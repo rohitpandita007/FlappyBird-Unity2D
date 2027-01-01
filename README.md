@@ -1,6 +1,6 @@
 # 🐦 Flappy Bird – Unity 2D
 
-A simple 2D Flappy Bird-style game developed using **Unity and C#**. This project was created as a learning exercise to understand Unity 2D game development, player controls, physics, collision detection, obstacle spawning, and scene management.
+A simple 2D Flappy Bird-style mobile game developed using **Unity and C#**. This project was created as a learning exercise to understand Unity 2D game development, player controls, physics, collision detection, obstacle spawning, and scene management.
 
 ## 📱 Download for Android
 
